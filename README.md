@@ -11,6 +11,10 @@ Minimalist dashboard tracking my financial engines, econometric forecasting mode
   * *Description:* Fully integrated 3-statement engine adapting a corporate template into a specialized banking asset-liability spread framework. Features automated non-cash loan provisioning add-backs, credit allowance reversal offsets, and Basel III institutional metrics (ADR/IDR).
   * *Tech Stack:* Advanced Excel, Corporate Finance, FI Accounting.
 
+* **[Maple Leaf Cement Factory (PSX: MLCF) — 3-Statement Model & DCF Valuation](./MLCF-Valuation-Model.md)**
+    * *Description:* Post-amalgamation (MLCF + PIOC) integrated 3-statement model (FY24A–FY31F) with iterative debt deleveraging and a PKR-calibrated unlevered DCF valuation yielding PKR 146.18/share (+34% upside).
+    * *Tech Stack:* Excel (Iterative Circularity, 3-Statement Modeling, DCF & CAPM/WACC), Financial Valuation, Equity Research.
+
 ---
 
 ## 📈 2. Econometric Modeling & Quantitative Research
