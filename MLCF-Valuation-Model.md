@@ -16,6 +16,6 @@ Derived an Enterprise Value of **PKR 230.17B** and an Equity Value of **PKR 153.
 
 ### 📂 Model Deliverables & Documentation
 * 📄 **[View Integrated 3-Statement Financial Model (PDF)](./MLCF%20-%203StatementModel.pdf)**
-* 📄 **[View Unlevered DCF Valuation & WACC Report (PDF)](MLCF - Valuation.pdf)**
+* 📄 **[View Unlevered DCF Valuation & WACC Report (PDF)](./MLCF%20-%20DCF%20Valuation.pdf)**
 
 > *Note: To preserve formula integrity and prevent unauthorized redistribution, the live `.xlsx` workbook (with iterative circularity and dynamic case switches) is available upon request for recruitment and technical review.*
